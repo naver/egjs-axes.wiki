@@ -1,4 +1,18 @@
 ## InputType은 어떻게 eg.Axes에 사용자의 입력을 전달하는가?
+InputType은 connect 메소드의 첫번째 파라미터로 전달된 observer의 3개의 메소드를 통해 사용자 입력의 변화량을 전달한다.
+
+
+> Typescript를 사용하는 경우 IInputTypeObserver로 정의된 Observer를 사용할 수 있다.  
+> https://github.com/naver/egjs-axes/blob/master/src/inputType/InputType.ts
+> ```ts
+> interface IInputTypeObserver {
+>	options: AxesOption;
+>	hold(inputType: IInputType, event);
+>	change(inputType: IInputType, event, offset: Axis);
+>	release(inputType: IInputType, event, offset: Axis, duration?: number);
+>}
+>```
+
 
 
 ## Custom InputType 구현 대상
