@@ -1,0 +1,75 @@
+## How to create a custom InputType
+
+eg.Axes의 InputType 클래스는 다음 속성과 메소드를 구현해야만 한다.
+
+> Typescript를 사용하는 경우 IInputType 인터페이스를 구현한 객체를 InputType으로 사용 할 수 있다.  
+> https://github.com/naver/egjs-axes/blob/master/src/inputType/InputType.ts
+> ```ts
+> interface IInputType {
+>	axes: string[];
+>	element: HTMLElement;
+>	mapAxes(axes: string[]);
+>	connect(observer: IInputTypeObserver): IInputType;
+>	disconnect();
+>	destroy();
+>}
+>```
+
+### Property
+- axes: string[];
+- element: HTMLElement;
+
+### Method
+#### Constrouctor
+만드는 InputType의 생성자는 다음의 형태를 권장한다.
+```js
+new BlaInput(elemenet, options);
+```
+생성자에서는 사용자 입력을 받을 대상 엘리먼트와 옵션을 설정하고, 그외 내부적으로 사용될 속성들을 지정한다.
+```js
+constructor(el, options) {
+  this.element = $(el);
+  this.options = {
+    ...{
+       scale: 1,
+       throttle: 100
+    }, ...options
+  };
+  // ...
+}
+```
+
+#### connect(observer: IInputTypeObserver): IInputType
+사용자 입력을 받을 수 있는 이벤트를 등록한다.
+eg.Axes에의해 [axes.connect](https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#connect)가 호출되는 시점에 불려진다.  
+
+```js
+connect(observer) {
+    this.element.addEventListener("wheel", this.onWheel);
+    return this;
+}
+```
+
+
+#### 2. mapAxes(axes: string[]);
+eg.Axes의 축 정보를 axes 속성에 저장한다.
+eg.Axes에의해 [axes.connect](https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#connect)가 호출되는 시점에 불려진다.
+```js
+mapAxes(axes) {
+   this.axes = axes;
+}
+```
+
+#### 3. disconnect();
+사용자의 입력을 받을 수 있는 이벤트를 해제한다.
+eg.Axes에의해 [axes.disconnect](https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#disconnect)가 호출되는 시점에 불려진다.  
+
+```js
+disconnect() {
+    this.element.removeEventListener("wheel", this.onWheel);
+    return this;
+}
+```
+
+#### 4. destroy();
+만드는 InputType을 소멸하는 기능을 한다.
