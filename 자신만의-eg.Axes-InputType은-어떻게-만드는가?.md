@@ -72,9 +72,9 @@ disconnect() {
 
 ### Property
 - element: HTMLElement
-  사용자의 입력 데이터가 발생하는 대상 HTMLElement
+  - 사용자의 입력 데이터가 발생하는 대상 HTMLElement
 
 - axes: string[]
-  eg.Axes의 축의 키값을 string 배열로 저장한다.  
-  InputType의 mapAxes 메소드에서 값을 설정한다. 또한, eg.Axes 내부에서도 사용된다.
+  - eg.Axes의 축의 키값을 string 배열로 저장한다.  
+  - InputType의 mapAxes 메소드에서 값을 설정한다. 또한, eg.Axes 내부에서도 사용된다.
 
