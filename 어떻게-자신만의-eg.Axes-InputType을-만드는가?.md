@@ -20,7 +20,7 @@ eg.Axes의 InputType 클래스는 다음 속성과 메소드를 구현해야만 
 - element: HTMLElement;
 
 ### Method
-#### Constrouctor
+#### 1. Constrouctor
 만드는 InputType의 생성자는 다음의 형태를 권장한다.
 ```js
 new BlaInput(elemenet, options);
@@ -39,7 +39,7 @@ constructor(el, options) {
 }
 ```
 
-#### connect(observer: IInputTypeObserver): IInputType
+#### 2. connect(observer: IInputTypeObserver): IInputType `필수 구현`
 사용자 입력을 받을 수 있는 이벤트를 등록한다.
 eg.Axes에의해 [axes.connect](https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#connect)가 호출되는 시점에 불려진다.  
 
@@ -51,7 +51,7 @@ connect(observer) {
 ```
 
 
-#### 2. mapAxes(axes: string[]);
+#### 3. mapAxes(axes: string[]); `필수 구현`
 eg.Axes의 축 정보를 axes 속성에 저장한다.
 eg.Axes에의해 [axes.connect](https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#connect)가 호출되는 시점에 불려진다.
 ```js
@@ -60,7 +60,7 @@ mapAxes(axes) {
 }
 ```
 
-#### 3. disconnect();
+#### 4. disconnect() `필수 구현`
 사용자의 입력을 받을 수 있는 이벤트를 해제한다.
 eg.Axes에의해 [axes.disconnect](https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#disconnect)가 호출되는 시점에 불려진다.  
 
@@ -71,5 +71,5 @@ disconnect() {
 }
 ```
 
-#### 4. destroy();
+#### 4. destroy()
 만드는 InputType을 소멸하는 기능을 한다.
