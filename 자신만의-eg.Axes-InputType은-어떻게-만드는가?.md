@@ -38,7 +38,7 @@ constructor(el, options) {
 }
 ```
 
-#### 2. connect(observer: IInputTypeObserver): IInputType `필수 구현`
+#### 2. connect(observer: IInputTypeObserver): IInputType `필수`
 사용자 입력을 받을 수 있는 이벤트를 등록한다.
 eg.Axes에의해 [axes.connect](https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#connect)가 호출되는 시점에 불려진다.  
 
@@ -50,7 +50,7 @@ connect(observer) {
 ```
 
 
-#### 3. mapAxes(axes: string[]); `필수 구현`
+#### 3. mapAxes(axes: string[]); `필수`
 eg.Axes의 축 정보를 axes 속성에 저장한다.
 eg.Axes에의해 [axes.connect](https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#connect)가 호출되는 시점에 불려진다.
 ```js
@@ -59,7 +59,7 @@ mapAxes(axes) {
 }
 ```
 
-#### 4. disconnect() `필수 구현`
+#### 4. disconnect() `필수`
 사용자의 입력을 받을 수 있는 이벤트를 해제한다.
 eg.Axes에의해 [axes.disconnect](https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#disconnect)가 호출되는 시점에 불려진다.  
 
