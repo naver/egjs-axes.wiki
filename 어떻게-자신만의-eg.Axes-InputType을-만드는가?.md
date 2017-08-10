@@ -1,6 +1,6 @@
 ## How to create a custom InputType
 
-eg.Axes의 InputType 클래스는 다음 속성과 메소드를 구현해야만 한다.
+eg.Axes의 InputType 클래스는 다음 속성과 메소드를 꼭! 구현해야만 한다.
 
 > Typescript를 사용하는 경우 IInputType 인터페이스를 구현한 객체를 InputType으로 사용 할 수 있다.  
 > https://github.com/naver/egjs-axes/blob/master/src/inputType/InputType.ts
