@@ -70,7 +70,7 @@ disconnect() {
 }
 ```
 
-#### 4. destroy()
+#### 5. destroy()
 만드는 InputType을 소멸하는 기능을 한다.
 
 ### Property
