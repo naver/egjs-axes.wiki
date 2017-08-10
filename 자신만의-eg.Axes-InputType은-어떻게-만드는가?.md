@@ -15,10 +15,6 @@ eg.Axes의 InputType 클래스는 다음 속성과 메소드를 꼭! 구현해�
 >}
 >```
 
-### Property
-- axes: string[];
-- element: HTMLElement;
-
 ### Method
 #### 1. Constrouctor
 만드는 InputType의 생성자는 다음의 형태를 권장한다.
@@ -73,3 +69,12 @@ disconnect() {
 
 #### 4. destroy()
 만드는 InputType을 소멸하는 기능을 한다.
+
+### Property
+- element: HTMLElement
+  사용자의 입력 데이터가 발생하는 대상 HTMLElement
+
+- axes: string[]
+  eg.Axes의 축의 키값을 string 배열로 저장한다.  
+  InputType의 mapAxes 메소드에서 값을 설정한다. 또한, eg.Axes 내부에서도 사용된다.
+
