@@ -1,5 +1,6 @@
 ## InputType은 어떻게 eg.Axes에 사용자의 입력을 전달하는가?
 InputType은 connect 메소드의 첫번째 파라미터로 전달된 observer의 3개의 메소드를 통해 사용자 입력의 변화량을 전달한다.
+![2017-08-10 11 26 05](https://user-images.githubusercontent.com/1383952/29151855-e0f4b216-7dbe-11e7-918d-35298eb577aa.png)
 
 
 > Typescript를 사용하는 경우 IInputTypeObserver로 정의된 Observer를 사용할 수 있다.  
