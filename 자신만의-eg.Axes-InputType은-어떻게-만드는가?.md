@@ -13,6 +13,52 @@ InputType은 connect 메소드의 첫번째 파라미터로 전달된 observer�
 >}
 >```
 
+### 1. hold(inputType: IInputType, event)
+사용자 입력의 시작을 eg.Axes에게 알려준다.
+- inputType: 구현한 InputType을 전달한다.
+- event: 사용자 입력에서 발생한 이벤트 객체를 전달한다.
+
+```js
+observer.hold(this, event);
+```
+
+
+### 2. change(inputType: IInputType, event, offset: Axis)
+사용자의 입력의 변화량을 eg.Axes에게 알려준다.
+- inputType: 구현한 InputType을 전달한다.
+- event: 사용자 입력에서 발생한 이벤트 객체를 전달한다.
+- offset: eg.Axes와 연결된 축의 변화량을 전달한다.
+
+```js
+observer.change(this, event, {
+  "x": 10,
+  "y": 0
+});
+```
+
+### 3. release(inputType: IInputType, event, offset: Axis, duration?: number)
+사용자 입력의 종료를 eg.Axes에게 알려준다.
+- inputType: 구현한 InputType을 전달한다.
+- event: 사용자 입력에서 발생한 이벤트 객체를 전달한다.
+- offset: eg.Axes와 연결된 축의 변화량을 전달한다.
+- duration: 애니메이션 이동시간을 전달한다.
+  - release 시점의 축의 변화량이 많은 경우 eg.Axes는 계산된 애니메이션 이동시간으로 좌표를 애니메이션 한다. 만약 축의 변화량이 많지 않은 경우에는 애니메이션 되지 않는다.
+  - 만약, 의도적으로 애니메이션으로 좌표를 이용하고자 한다면 duration 값을 명시한다.
+
+```js
+
+// Animation is decided by eg.Axes.
+observer.release(this, event, {
+  "x": 100,
+  "y": 0
+});
+
+// Increase the x-axis value by 10 for 3 seconds.
+observer.release(this, event, {
+  "x": 10,
+  "y": 0
+}, 3000);
+```
 
 
 ## Custom InputType 구현 대상
