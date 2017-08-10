@@ -1,4 +1,4 @@
-## How to create a custom InputType
+## Custom InputType 구현 대상
 
 eg.Axes의 InputType 클래스는 다음 속성과 메소드를 꼭! 구현해야만 한다.
 
@@ -77,4 +77,6 @@ disconnect() {
 - axes: string[]
   - eg.Axes의 축의 키값을 string 배열로 저장한다.  
   - InputType의 mapAxes 메소드에서 값을 설정한다. 또한, eg.Axes 내부에서도 사용된다.
+
+## InputType은 어떻게 eg.Axes에 사용자의 입력을 전달하는가?
 
