@@ -8,6 +8,7 @@ InputType passes the amount of user input change via the three methods of observ
 > ```ts
 > interface IInputTypeObserver {
 >	options: AxesOption;
+>       get(inputType: IInputType): Axis;
 >	hold(inputType: IInputType, event);
 >	change(inputType: IInputType, event, offset: Axis);
 >	release(inputType: IInputType, event, offset: Axis, duration?: number);
@@ -59,6 +60,14 @@ observer.release(this, event, {
   "x": 10,
   "y": 0
 }, 3000);
+```
+
+### 4. get(inputType: IInputType): Axis
+Returns the axis information mapped to InputType.
+- inputType: pass the implemented InputType.
+
+```js
+observer.get(this); // {x: 20}
 ```
 
 
