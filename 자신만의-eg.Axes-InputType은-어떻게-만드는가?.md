@@ -8,6 +8,7 @@ InputType은 connect 메소드의 첫번째 파라미터로 전달된 observer�
 > ```ts
 > interface IInputTypeObserver {
 >	options: AxesOption;
+>       get(inputType: IInputType): Axis;
 >	hold(inputType: IInputType, event);
 >	change(inputType: IInputType, event, offset: Axis);
 >	release(inputType: IInputType, event, offset: Axis, duration?: number);
@@ -61,6 +62,14 @@ observer.release(this, event, {
 }, 3000);
 ```
 
+
+### 4. get(inputType: IInputType): Axis
+InputType과 맵핑된 축정보를 얻을수 있다.
+- inputType: 구현한 InputType을 전달한다.
+
+```js
+observer.get(this); // {x: 20}
+```
 
 ## Custom InputType 구현 대상
 
