@@ -17,7 +17,7 @@
 
 
 ### `axis` examples
-#### Using the range property
+#### When using the range property
 ```jsx
 <Axes axis={
   {
@@ -29,7 +29,7 @@
 ...
 </Axes>
 ```
-#### Using the range and bounce properties
+#### When using the range and bounce properties
 ```jsx
 <Axes axis={{
     x: {
@@ -61,7 +61,7 @@
 ...
 </Axes>
 ```
-#### Using multi inputTypes
+#### When using multiple inputTypes
 ```jsx
 <Axes inputs={[
     new MoveKeyInput({axis: "x y", scale: [10, -10]}),
