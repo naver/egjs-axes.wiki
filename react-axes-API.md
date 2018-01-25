@@ -4,7 +4,7 @@
 |name|type|description|
 |---|---------------|---|
 |axis|Map(key: string, value: [AxisOption](https://naver.github.io/egjs-axes/release/latest/doc/global.html#AxisOption))|The key of the axis specifies the name to use as the logical virtual coordinate system.|
-|inputs|Array(InputType), InputType| The inputType instance to associate with the axis of eg.Axes|
+|inputs|InputType[] or InputType| The inputType instance to associate with the axis of eg.Axes|
 |other props||[AxesOption](https://naver.github.io/egjs-axes/release/latest/doc/global.html#AxesOptionObject)|
 
 ### InputTypes
