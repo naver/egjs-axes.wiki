@@ -7,11 +7,14 @@
 |inputs|InputType[] or InputType| The inputType instance to associate with the axis of eg.Axes|
 |other props||[AxesOption](https://naver.github.io/egjs-axes/release/latest/doc/global.html#AxesOptionObject)|
 
-### InputTypes
-* [MoveKeyInput](https://naver.github.io/egjs-axes/release/latest/doc/global.html#MoveKeyInputOption)
-* [PanInput](https://naver.github.io/egjs-axes/release/latest/doc/global.html#PanInputOption)
-* [PinchInput](https://naver.github.io/egjs-axes/release/latest/doc/global.html#PinchInputOption)
-* [WheelInput](https://naver.github.io/egjs-axes/release/latest/doc/global.html#WheelInputOption)
+> #### InputTypes
+> All inputTypes provide an `axis` property that represents the axis.
+>
+> * MoveKeyInput(options: [MoveKeyInputOption](https://naver.github.io/egjs-axes/release/latest/doc/global.html#MoveKeyInputOption))
+> * PanInput(options: [PanInputOption](https://naver.github.io/egjs-axes/release/latest/doc/global.html#PanInputOption))
+> * PinchInput(options: [PinchInput](https://naver.github.io/egjs-axes/release/latest/doc/global.html#PinchInputOption))
+> * WheelInput(options: [WheelInputOption](https://naver.github.io/egjs-axes/release/latest/doc/global.html#WheelInputOption))
+
 
 ### `axis` examples
 #### Using the range property
@@ -47,7 +50,7 @@
 ```
 
 ### `inputs` examples
-#### Single Input
+#### Using one inputType
 ```jsx
 <Axes inputs={
    new MoveKeyInput({
@@ -58,7 +61,7 @@
 ...
 </Axes>
 ```
-#### Multiple Inputs
+#### Using multi inputTypes
 ```jsx
 <Axes inputs={[
     new MoveKeyInput({axis: "x y", scale: [10, -10]}),
