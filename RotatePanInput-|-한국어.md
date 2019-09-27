@@ -1,5 +1,3 @@
-# RotatePanInput
-
 **RotatePanInput** 은 터치로 움직인 각도를 반환해주는 Axes 의 Input 타입으로 PanInput 의 원형 버전입니다.
 
 > 참고로 Input Type 은 Axes 의 Plugin 입니다. 사용자 입력에 따른 변화값을 Axes 에 전달해주는 역할을 합니다. Axes 는  그 변화값을 누적시켜 최종 좌표 값을 갖게 됩니다. 그리고 Axes 는 그 변경 내용을 사용자에게 이벤트를 통해 전달합니다.
