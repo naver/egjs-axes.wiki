@@ -1,6 +1,4 @@
-# RotatePanInput
-
-RotatePanInput is a circular version of PanInput, an Axes input type that returns the angle touched.
+**RotatePanInput** is a circular version of PanInput, an Axes input type that returns the angle touched.
 
 > For reference, Input Type is Axes Plugin. It delivers the change value according to user input to Axes. Axes accumulates the change and gets the final coordinate value. Axes sends an event to the user of the change.
 >
@@ -15,6 +13,8 @@ A representative example is the home screen of the NAVER Green Dot Project.
 > https://m.naver.com/
 >
 > You can see the UI on mobile phone.
+
+![](https://user-images.githubusercontent.com/3255471/65751514-c247f700-e145-11e9-836c-8fa670dedf7c.gif)
 
 ## How to use
 
@@ -48,7 +48,7 @@ axes.connect("angle", input);
 
 ## example
 
-  - Codepen-RotatePanInput
+  - [Codepen - RotatePanInput Basic](https://codepen.io/egjs/pen/aboMNmw)
 
 ## Precautions
 
