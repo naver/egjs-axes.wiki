@@ -1,4 +1,4 @@
-**RotatePanInput** is a circular version of PanInput, an Axes input type that returns the angle touched.
+**RotatePanInput** is a circular version of PanInput, an Axes input type that returns the angle moved by a touch.
 
 > For reference, Input Type is Axes Plugin. It delivers the change value according to user input to Axes. Axes accumulates the change and gets the final coordinate value. Axes sends an event to the user of the change.
 >
