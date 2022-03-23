@@ -135,7 +135,7 @@ mapAxes(axes) {
 
 #### 4. disconnect() `required`
 Releases events that can receive user input.
-It is called by eg.Axes when [axes.disconnect] (https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#disconnect) is called.
+It is called by eg.Axes when [axes.disconnect](https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#disconnect) is called.
 
 ```js
 disconnect() {
