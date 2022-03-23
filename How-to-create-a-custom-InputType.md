@@ -112,7 +112,7 @@ constructor(el, options) {
 
 #### 2. connect(observer: IInputTypeObserver): IInputType `required`
 Register an event that can receive user input.
-It is called by eg.Axes when [axes.connect] (https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#connect) is called.
+It is called by eg.Axes when [axes.connect](https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#connect) is called.
 
 ```js
 connect(observer) {
@@ -125,7 +125,7 @@ connect(observer) {
 #### 3. mapAxes(axes: string[]); `required`
 
 The axis information of eg.Axes is stored in the axes property.
-It is called by eg.Axes when [axes.connect] (https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#connect) is called.
+It is called by eg.Axes when [axes.connect](https://naver.github.io/egjs-axes/release/latest/doc/eg.Axes.html#connect) is called.
 
 ```js
 mapAxes(axes) {
